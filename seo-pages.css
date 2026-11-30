@@ -4,3 +4,5 @@
 
 picture{display:contents}
 .pilot-book{display:inline-flex;min-height:48px;align-items:center;justify-content:center;border:2px solid var(--pilot-accent);border-radius:999px;padding:.5rem 1rem;font-weight:800}
+
+/*mobile-header-v1*/@media(max-width:800px){.pilot-header{flex-direction:column;align-items:stretch;gap:.5rem}.pilot-brand span{display:inline;font-size:1rem;line-height:1.2}.pilot-header nav{gap:.25rem .9rem}.pilot-header nav a{min-height:44px}.pilot-header .pilot-book,.pilot-header .pilot-call{flex:1 1 44%;padding:.4rem .6rem;font-size:.9rem;text-align:center;white-space:nowrap}}
