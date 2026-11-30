@@ -6,3 +6,23 @@ picture{display:contents}
 .pilot-book{display:inline-flex;min-height:48px;align-items:center;justify-content:center;border:2px solid var(--pilot-accent);border-radius:999px;padding:.5rem 1rem;font-weight:800}
 
 /*mobile-header-v1*/@media(max-width:800px){.pilot-header{flex-direction:column;align-items:stretch;gap:.5rem}.pilot-brand span{display:inline;font-size:1rem;line-height:1.2}.pilot-header nav{gap:.25rem .9rem}.pilot-header nav a{min-height:44px}.pilot-header .pilot-book,.pilot-header .pilot-call{flex:1 1 44%;padding:.4rem .6rem;font-size:.9rem;text-align:center;white-space:nowrap}}
+
+/*unified-v3*/
+body.unified{--pilot-dark:#172329;--pilot-accent:#d47b45;--pilot-paper:#fafcf8;background:#fafcf8;color:#172329;font-family:var(--body,system-ui,sans-serif)}
+body.unified .site-header{position:sticky!important;top:0!important;inset:auto!important;left:0;right:0;background:#172329!important}
+body.unified main h1,body.unified main h2,body.unified main h3{font-family:var(--display,inherit)!important;letter-spacing:0;text-transform:none}
+body.unified main,body.unified main p,body.unified main li{font-family:var(--body,inherit)}
+body.unified .pilot-hero{background:#172329;color:#fff}
+body.unified .pilot-hero h1,body.unified .pilot-hero .eyebrow,body.unified .pilot-hero .pilot-answer{color:#fff}
+body.unified .eyebrow{color:#d47b45;font-family:var(--body,inherit);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+body.unified .pilot-call,body.unified .pilot-button{background:#d47b45;color:#fff!important}
+body.unified .pilot-cta{background:#172329;color:#fff}
+body.unified .pilot-cta h2,body.unified .pilot-cta p{color:#fff}
+body.unified .pilot-section.tone{background:rgba(127,127,127,.09);color:#172329}
+body.unified .pilot-section h2,body.unified .pilot-section h3,body.unified .pilot-section p,body.unified .pilot-section li{color:#172329}
+body.unified .pilot-section p,body.unified .pilot-section li{font-size:1.05rem;max-width:72ch}
+body.unified .pilot-section a:not(.pilot-button){color:#172329;text-decoration:underline;text-decoration-color:#d47b45;text-underline-offset:3px}
+body.unified main{padding-bottom:0}
+body.unified .site-footer a,body.unified .portfolio-footer a{min-height:0}
+body.unified .mobile-action-bar{z-index:90}
+@media(max-width:800px){body.unified{padding-bottom:72px}}
